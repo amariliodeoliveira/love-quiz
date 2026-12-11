@@ -19,7 +19,7 @@
     "@hookform/resolvers": "^5.9.0",
     "@neondatabase/serverless": "^1.1.0",
     "@twemoji/api": "^17.0.3",
-    "@vercel/functions": "^3.9.1",
+    "@vercel/functions": "^4.0.0",
     "ai": "^7.0.58",
     "next": "16.5.0",
     "next-intl": "^4.13.7",
